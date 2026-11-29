@@ -15,11 +15,11 @@
             "id": 11981144,
             "language": "Java",
             "license": "LGPL-2.1",
-            "last_commit": "2026-11-28T17:19:33Z",
+            "last_commit": "2026-11-29T17:03:19Z",
             "open_issues": 2169,
             "owner": "languagetool-org",
             "repo": "languagetool",
-            "stars": 15312,
+            "stars": 15315,
             "topics": [
               "grammar",
               "natural-language",
@@ -43,11 +43,11 @@
             "id": 266445736,
             "language": "Go",
             "license": "MIT",
-            "last_commit": "2026-11-28T10:38:27Z",
+            "last_commit": "2026-11-28T17:27:40Z",
             "open_issues": 188,
             "owner": "owncast",
             "repo": "owncast",
-            "stars": 11706,
+            "stars": 11705,
             "topics": [
               "activitypub",
               "broadcasting",
@@ -81,11 +81,11 @@
             "id": 40687563,
             "language": "Python",
             "license": "Apache-2.0",
-            "last_commit": "2026-11-28T17:24:15Z",
+            "last_commit": "2026-11-29T14:22:37Z",
             "open_issues": 1910,
             "owner": "oppia",
             "repo": "oppia",
-            "stars": 7015,
+            "stars": 7014,
             "topics": [
               "angular",
               "appengine",
@@ -126,7 +126,7 @@
             "open_issues": 130,
             "owner": "tastejs",
             "repo": "awesome-app-ideas",
-            "stars": 5668,
+            "stars": 5667,
             "topics": []
           },
           "first_seen": "2026-08-28T20:46:48.098Z"
@@ -225,7 +225,7 @@
             "open_issues": 0,
             "owner": "RichardLitt",
             "repo": "awesome-fantasy",
-            "stars": 1631,
+            "stars": 1632,
             "topics": [
               "awesome",
               "awesome-list",
@@ -289,6 +289,32 @@
         },
         {
           "node_type": "item",
+          "title": "List of all the awesome lists",
+          "description": "A collection of URLs. Excellent way to send your first pull-request.",
+          "children": [],
+          "repo_info": {
+            "archived": false,
+            "description": "The awesome list of all the awesome lists",
+            "homepage": null,
+            "id": 660112505,
+            "language": "Perl",
+            "license": "CC0-1.0",
+            "last_commit": "2026-11-17T05:02:23Z",
+            "open_issues": 1,
+            "owner": "szabgab",
+            "repo": "awesome-lists",
+            "stars": 545,
+            "topics": [
+              "awesome",
+              "awesome-list",
+              "awesome-lists",
+              "readme"
+            ]
+          },
+          "first_seen": "2026-08-28T20:46:48.098Z"
+        },
+        {
+          "node_type": "item",
           "title": "LaTeX Gboard Dictionary",
           "description": "⌨ Add shortcuts to a Gboard dictionary to allow Unicode to be typed with simple shortcuts on Android ⚡.",
           "children": [],
@@ -318,32 +344,6 @@
               "math-symbols",
               "shortcuts",
               "unicode"
-            ]
-          },
-          "first_seen": "2026-08-28T20:46:48.098Z"
-        },
-        {
-          "node_type": "item",
-          "title": "List of all the awesome lists",
-          "description": "A collection of URLs. Excellent way to send your first pull-request.",
-          "children": [],
-          "repo_info": {
-            "archived": false,
-            "description": "The awesome list of all the awesome lists",
-            "homepage": null,
-            "id": 660112505,
-            "language": "Perl",
-            "license": "CC0-1.0",
-            "last_commit": "2026-11-17T05:02:23Z",
-            "open_issues": 1,
-            "owner": "szabgab",
-            "repo": "awesome-lists",
-            "stars": 543,
-            "topics": [
-              "awesome",
-              "awesome-list",
-              "awesome-lists",
-              "readme"
             ]
           },
           "first_seen": "2026-08-28T20:46:48.098Z"
@@ -391,7 +391,7 @@
             "language": "JavaScript",
             "license": "MIT",
             "last_commit": "2026-06-20T21:56:43Z",
-            "open_issues": 36,
+            "open_issues": 37,
             "owner": "alfg",
             "repo": "opendrinks",
             "stars": 415,
@@ -464,7 +464,7 @@
             "open_issues": 3,
             "owner": "Jahenr",
             "repo": "CheatSheets",
-            "stars": 124,
+            "stars": 125,
             "topics": [
               "begginer-friendly",
               "beginner-project",
@@ -656,11 +656,11 @@
             "id": 68720867,
             "language": null,
             "license": "MIT",
-            "last_commit": "2026-11-28T17:07:50Z",
-            "open_issues": 643,
+            "last_commit": "2026-11-29T17:29:22Z",
+            "open_issues": 650,
             "owner": "firstcontributions",
             "repo": "first-contributions",
-            "stars": 57022,
+            "stars": 57040,
             "topics": [
               "beginner",
               "beginner-friendly",
@@ -689,10 +689,10 @@
             "language": null,
             "license": "MIT",
             "last_commit": "2026-10-21T16:19:25Z",
-            "open_issues": 67,
+            "open_issues": 70,
             "owner": "dipakkr",
             "repo": "awesome-ai-engineering",
-            "stars": 22652,
+            "stars": 22658,
             "topics": [
               "agentic-ai",
               "ai-agents",
@@ -733,7 +733,7 @@
             "open_issues": 48,
             "owner": "thomaspark",
             "repo": "flexboxfroggy",
-            "stars": 7383,
+            "stars": 7384,
             "topics": [
               "css",
               "flexbox",
@@ -981,7 +981,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-28T17:26:11.285Z",
+    "last_updated": "2026-11-29T17:32:00.033Z",
     "original_repository_info": {
       "archived": false,
       "description": null,
