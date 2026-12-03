@@ -15,8 +15,8 @@
             "id": 11981144,
             "language": "Java",
             "license": "LGPL-2.1",
-            "last_commit": "2026-12-02T05:33:31Z",
-            "open_issues": 2169,
+            "last_commit": "2026-12-03T07:49:21Z",
+            "open_issues": 2171,
             "owner": "languagetool-org",
             "repo": "languagetool",
             "stars": 15322,
@@ -47,7 +47,7 @@
             "open_issues": 188,
             "owner": "owncast",
             "repo": "owncast",
-            "stars": 11716,
+            "stars": 11722,
             "topics": [
               "activitypub",
               "broadcasting",
@@ -81,11 +81,11 @@
             "id": 40687563,
             "language": "Python",
             "license": "Apache-2.0",
-            "last_commit": "2026-12-01T22:33:08Z",
-            "open_issues": 1906,
+            "last_commit": "2026-12-03T10:27:05Z",
+            "open_issues": 1913,
             "owner": "oppia",
             "repo": "oppia",
-            "stars": 7015,
+            "stars": 7020,
             "topics": [
               "angular",
               "appengine",
@@ -174,7 +174,7 @@
             "open_issues": 23,
             "owner": "hendricius",
             "repo": "the-sourdough-framework",
-            "stars": 3649,
+            "stars": 3650,
             "topics": [
               "baking",
               "bread",
@@ -196,11 +196,11 @@
             "id": 155712190,
             "language": "TeX",
             "license": "NOASSERTION",
-            "last_commit": "2026-12-01T22:38:40Z",
-            "open_issues": 628,
+            "last_commit": "2026-12-03T09:35:27Z",
+            "open_issues": 627,
             "owner": "the-turing-way",
             "repo": "the-turing-way",
-            "stars": 2209,
+            "stars": 2208,
             "topics": [
               "community",
               "data-science",
@@ -300,10 +300,10 @@
             "language": "Perl",
             "license": "CC0-1.0",
             "last_commit": "2026-11-17T05:02:23Z",
-            "open_issues": 2,
+            "open_issues": 3,
             "owner": "szabgab",
             "repo": "awesome-lists",
-            "stars": 545,
+            "stars": 546,
             "topics": [
               "awesome",
               "awesome-list",
@@ -500,7 +500,7 @@
             "open_issues": 0,
             "owner": "Ashish-khanagwal",
             "repo": "Open-source-practice-and-resources",
-            "stars": 105,
+            "stars": 106,
             "topics": [
               "android-development",
               "devops",
@@ -531,7 +531,7 @@
             "open_issues": 19,
             "owner": "OSDC-Code-Maven",
             "repo": "open-source-by-organizations",
-            "stars": 73,
+            "stars": 74,
             "topics": []
           },
           "first_seen": "2026-08-28T20:46:48.098Z"
@@ -656,11 +656,11 @@
             "id": 68720867,
             "language": null,
             "license": "MIT",
-            "last_commit": "2026-12-02T06:27:25Z",
-            "open_issues": 682,
+            "last_commit": "2026-12-02T21:45:46Z",
+            "open_issues": 702,
             "owner": "firstcontributions",
             "repo": "first-contributions",
-            "stars": 57068,
+            "stars": 57079,
             "topics": [
               "beginner",
               "beginner-friendly",
@@ -689,10 +689,10 @@
             "language": null,
             "license": "MIT",
             "last_commit": "2026-10-21T16:19:25Z",
-            "open_issues": 71,
+            "open_issues": 76,
             "owner": "dipakkr",
             "repo": "awesome-ai-engineering",
-            "stars": 22671,
+            "stars": 22672,
             "topics": [
               "agentic-ai",
               "ai-agents",
@@ -733,7 +733,7 @@
             "open_issues": 48,
             "owner": "thomaspark",
             "repo": "flexboxfroggy",
-            "stars": 7385,
+            "stars": 7386,
             "topics": [
               "css",
               "flexbox",
@@ -759,7 +759,7 @@
             "open_issues": 47,
             "owner": "swapagarwal",
             "repo": "awesome-eli5",
-            "stars": 464,
+            "stars": 466,
             "topics": [
               "awesome",
               "awesome-list",
@@ -820,7 +820,7 @@
             "open_issues": 38,
             "owner": "swapagarwal",
             "repo": "awesome-inspiration",
-            "stars": 303,
+            "stars": 304,
             "topics": [
               "awesome",
               "awesome-list",
@@ -907,7 +907,7 @@
             "open_issues": 0,
             "owner": "LiviaGitHub",
             "repo": "basic-github-commands",
-            "stars": 31,
+            "stars": 32,
             "topics": []
           },
           "first_seen": "2026-08-28T20:46:48.098Z"
@@ -981,7 +981,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-12-02T06:42:04.235Z",
+    "last_updated": "2026-12-03T11:06:04.291Z",
     "original_repository_info": {
       "archived": false,
       "description": null,
@@ -990,10 +990,10 @@
       "language": null,
       "license": null,
       "last_commit": "2026-08-05T05:45:18Z",
-      "open_issues": 0,
+      "open_issues": 1,
       "owner": "szabgab",
       "repo": "awesome-for-non-programmers",
-      "stars": 2034,
+      "stars": 2036,
       "topics": [
         "awesome",
         "awesome-list",
