@@ -15,11 +15,11 @@
             "id": 11981144,
             "language": "Java",
             "license": "LGPL-2.1",
-            "last_commit": "2026-12-03T07:49:21Z",
-            "open_issues": 2171,
+            "last_commit": "2026-12-31T20:51:28Z",
+            "open_issues": 2205,
             "owner": "languagetool-org",
             "repo": "languagetool",
-            "stars": 15322,
+            "stars": 15434,
             "topics": [
               "grammar",
               "natural-language",
@@ -43,11 +43,11 @@
             "id": 266445736,
             "language": "Go",
             "license": "MIT",
-            "last_commit": "2026-11-30T19:36:38Z",
-            "open_issues": 188,
+            "last_commit": "2026-12-30T04:08:33Z",
+            "open_issues": 209,
             "owner": "owncast",
             "repo": "owncast",
-            "stars": 11722,
+            "stars": 11802,
             "topics": [
               "activitypub",
               "broadcasting",
@@ -81,11 +81,11 @@
             "id": 40687563,
             "language": "Python",
             "license": "Apache-2.0",
-            "last_commit": "2026-12-03T10:27:05Z",
-            "open_issues": 1913,
+            "last_commit": "2027-01-01T14:00:23Z",
+            "open_issues": 1892,
             "owner": "oppia",
             "repo": "oppia",
-            "stars": 7020,
+            "stars": 7097,
             "topics": [
               "angular",
               "appengine",
@@ -126,7 +126,7 @@
             "open_issues": 130,
             "owner": "tastejs",
             "repo": "awesome-app-ideas",
-            "stars": 5667,
+            "stars": 5675,
             "topics": []
           },
           "first_seen": "2026-08-28T20:46:48.098Z"
@@ -147,7 +147,7 @@
             "open_issues": 80,
             "owner": "swapagarwal",
             "repo": "swag-for-dev",
-            "stars": 4407,
+            "stars": 4414,
             "topics": [
               "awesome",
               "awesome-list",
@@ -170,11 +170,11 @@
             "id": 450634273,
             "language": "TeX",
             "license": "CC-BY-SA-4.0",
-            "last_commit": "2026-11-30T11:24:10Z",
+            "last_commit": "2026-12-15T14:30:12Z",
             "open_issues": 23,
             "owner": "hendricius",
             "repo": "the-sourdough-framework",
-            "stars": 3650,
+            "stars": 3662,
             "topics": [
               "baking",
               "bread",
@@ -196,11 +196,11 @@
             "id": 155712190,
             "language": "TeX",
             "license": "NOASSERTION",
-            "last_commit": "2026-12-03T09:35:27Z",
-            "open_issues": 627,
+            "last_commit": "2026-12-22T14:47:49Z",
+            "open_issues": 642,
             "owner": "the-turing-way",
             "repo": "the-turing-way",
-            "stars": 2208,
+            "stars": 2223,
             "topics": [
               "community",
               "data-science",
@@ -225,7 +225,7 @@
             "open_issues": 0,
             "owner": "RichardLitt",
             "repo": "awesome-fantasy",
-            "stars": 1635,
+            "stars": 1660,
             "topics": [
               "awesome",
               "awesome-list",
@@ -250,7 +250,7 @@
             "language": "Python",
             "license": null,
             "last_commit": "2024-08-07T01:02:49Z",
-            "open_issues": 162,
+            "open_issues": 161,
             "owner": "shrutikapoor08",
             "repo": "devjoke",
             "stars": 1055,
@@ -275,11 +275,11 @@
             "id": 329970318,
             "language": "Go Template",
             "license": "Apache-2.0",
-            "last_commit": "2026-11-30T15:22:24Z",
-            "open_issues": 240,
+            "last_commit": "2026-12-28T08:35:19Z",
+            "open_issues": 248,
             "owner": "cncf",
             "repo": "glossary",
-            "stars": 732,
+            "stars": 736,
             "topics": [
               "cloud-native",
               "cncf"
@@ -300,10 +300,10 @@
             "language": "Perl",
             "license": "CC0-1.0",
             "last_commit": "2026-11-17T05:02:23Z",
-            "open_issues": 3,
+            "open_issues": 11,
             "owner": "szabgab",
             "repo": "awesome-lists",
-            "stars": 546,
+            "stars": 578,
             "topics": [
               "awesome",
               "awesome-list",
@@ -329,7 +329,7 @@
             "open_issues": 7,
             "owner": "DenverCoder1",
             "repo": "latex-gboard-dictionary",
-            "stars": 545,
+            "stars": 549,
             "topics": [
               "calculus",
               "dictionary",
@@ -361,10 +361,10 @@
             "language": "HTML",
             "license": "MIT",
             "last_commit": "2025-05-05T07:17:45Z",
-            "open_issues": 775,
+            "open_issues": 780,
             "owner": "akshitagupta15june",
             "repo": "PetMe",
-            "stars": 518,
+            "stars": 519,
             "topics": [
               "collaborate",
               "communityexchange",
@@ -394,7 +394,7 @@
             "open_issues": 37,
             "owner": "alfg",
             "repo": "opendrinks",
-            "stars": 415,
+            "stars": 414,
             "topics": [
               "cocktails",
               "drinks",
@@ -405,6 +405,42 @@
               "node",
               "recipes",
               "vue"
+            ]
+          },
+          "first_seen": "2026-08-28T20:46:48.098Z"
+        },
+        {
+          "node_type": "item",
+          "title": "CheatSheets",
+          "description": "Cheat sheet documentation project that allows contributors to add and reference most common commands for systems we know and love in a single place.",
+          "children": [],
+          "repo_info": {
+            "archived": false,
+            "description": "Cheat Sheets for many well know systems. Featured on https://github.com/szabgab/awesome-for-non-programmers",
+            "homepage": null,
+            "id": 418893241,
+            "language": null,
+            "license": null,
+            "last_commit": "2025-10-12T18:30:30Z",
+            "open_issues": 3,
+            "owner": "Jahenr",
+            "repo": "CheatSheets",
+            "stars": 127,
+            "topics": [
+              "begginer-friendly",
+              "beginner-project",
+              "chill",
+              "community",
+              "documentation",
+              "documentation-tool",
+              "first-timers-friendly",
+              "git",
+              "hacktoberfest",
+              "hacktoberfest-accepted",
+              "hacktoberfest-starter",
+              "hacktoberfest2025",
+              "markdown",
+              "open-source"
             ]
           },
           "first_seen": "2026-08-28T20:46:48.098Z"
@@ -423,7 +459,7 @@
             "license": "GPL-3.0",
             "last_commit": "2023-10-03T19:37:55Z",
             "open_issues": 100,
-            "owner": "wyattowalsh",
+            "owner": "wyatt9000",
             "repo": "data-science-notes",
             "stars": 126,
             "topics": [
@@ -450,42 +486,6 @@
         },
         {
           "node_type": "item",
-          "title": "CheatSheets",
-          "description": "Cheat sheet documentation project that allows contributors to add and reference most common commands for systems we know and love in a single place.",
-          "children": [],
-          "repo_info": {
-            "archived": false,
-            "description": "Cheat Sheets for many well know systems. Featured on https://github.com/szabgab/awesome-for-non-programmers",
-            "homepage": null,
-            "id": 418893241,
-            "language": null,
-            "license": null,
-            "last_commit": "2025-10-12T18:30:30Z",
-            "open_issues": 3,
-            "owner": "Jahenr",
-            "repo": "CheatSheets",
-            "stars": 125,
-            "topics": [
-              "begginer-friendly",
-              "beginner-project",
-              "chill",
-              "community",
-              "documentation",
-              "documentation-tool",
-              "first-timers-friendly",
-              "git",
-              "hacktoberfest",
-              "hacktoberfest-accepted",
-              "hacktoberfest-starter",
-              "hacktoberfest2025",
-              "markdown",
-              "open-source"
-            ]
-          },
-          "first_seen": "2026-08-28T20:46:48.098Z"
-        },
-        {
-          "node_type": "item",
           "title": "Open Source Practice and Resources",
           "description": "Make your first pull request with beginner friendly project, just add relevant resources which you find beneficial and adding values to your learning journey💪.",
           "children": [],
@@ -500,7 +500,7 @@
             "open_issues": 0,
             "owner": "Ashish-khanagwal",
             "repo": "Open-source-practice-and-resources",
-            "stars": 106,
+            "stars": 107,
             "topics": [
               "android-development",
               "devops",
@@ -549,10 +549,10 @@
             "language": null,
             "license": "MIT",
             "last_commit": "2026-10-25T07:25:08Z",
-            "open_issues": 12,
+            "open_issues": 13,
             "owner": "OpenSource-Communities",
             "repo": "pizza-verse",
-            "stars": 47,
+            "stars": 48,
             "topics": [
               "beginner-friendly",
               "hacktoberfest"
@@ -576,7 +576,7 @@
             "open_issues": 0,
             "owner": "omkar-foss",
             "repo": "awesome-animal-care",
-            "stars": 23,
+            "stars": 24,
             "topics": [
               "animal-care",
               "animal-rescue",
@@ -608,7 +608,7 @@
             "id": 1293331196,
             "language": "TypeScript",
             "license": "MIT",
-            "last_commit": "2026-11-30T22:50:00Z",
+            "last_commit": "2026-12-31T17:06:52Z",
             "open_issues": 85,
             "owner": "duct-tape2",
             "repo": "ai-language-partner",
@@ -637,6 +637,42 @@
             ]
           },
           "first_seen": "2026-08-28T20:46:48.098Z"
+        },
+        {
+          "node_type": "item",
+          "title": "HealthVietnam",
+          "description": "Multilingual open-documentation health hub supporting 8 live languages (, , , , , , , ) and a 15-language directory. Non-programmers can review natural phrasing and translations, suggest new health topics or FAQs, and report broken links.",
+          "children": [],
+          "repo_info": {
+            "archived": false,
+            "description": "Open 15-language evidence-based health directory, 41 free WHO Asia-Pacific clinical calculators, 5 AI Agent Skills & zero-auth Remote Health MCP.",
+            "homepage": "https://healthvietnam.com",
+            "id": 1495811144,
+            "language": null,
+            "license": "NOASSERTION",
+            "last_commit": "2026-12-21T09:59:01Z",
+            "open_issues": 1,
+            "owner": "healthvietnam",
+            "repo": "healthvietnam.com",
+            "stars": 7,
+            "topics": [
+              "health",
+              "health-check",
+              "health-data",
+              "health-tech",
+              "healthcare-analytics",
+              "healthcare-application",
+              "healthkit",
+              "healthtech",
+              "medical",
+              "medical-ai",
+              "medical-application",
+              "medical-education",
+              "medical-image-processing",
+              "medical-imaging"
+            ]
+          },
+          "first_seen": "2027-01-01T17:17:47.189Z"
         }
       ],
       "title": "The projects"
@@ -656,11 +692,11 @@
             "id": 68720867,
             "language": null,
             "license": "MIT",
-            "last_commit": "2026-12-02T21:45:46Z",
-            "open_issues": 702,
+            "last_commit": "2027-01-01T17:11:23Z",
+            "open_issues": 334,
             "owner": "firstcontributions",
             "repo": "first-contributions",
-            "stars": 57079,
+            "stars": 57411,
             "topics": [
               "beginner",
               "beginner-friendly",
@@ -689,10 +725,10 @@
             "language": null,
             "license": "MIT",
             "last_commit": "2026-10-21T16:19:25Z",
-            "open_issues": 76,
+            "open_issues": 142,
             "owner": "dipakkr",
             "repo": "awesome-ai-engineering",
-            "stars": 22672,
+            "stars": 22815,
             "topics": [
               "agentic-ai",
               "ai-agents",
@@ -729,11 +765,11 @@
             "id": 46774900,
             "language": "JavaScript",
             "license": "MIT",
-            "last_commit": "2026-01-04T19:19:53Z",
+            "last_commit": "2026-12-31T05:28:06Z",
             "open_issues": 48,
             "owner": "thomaspark",
             "repo": "flexboxfroggy",
-            "stars": 7386,
+            "stars": 7385,
             "topics": [
               "css",
               "flexbox",
@@ -759,7 +795,7 @@
             "open_issues": 47,
             "owner": "swapagarwal",
             "repo": "awesome-eli5",
-            "stars": 466,
+            "stars": 469,
             "topics": [
               "awesome",
               "awesome-list",
@@ -781,10 +817,10 @@
             "language": null,
             "license": "Unlicense",
             "last_commit": "2026-01-15T09:23:43Z",
-            "open_issues": 3,
+            "open_issues": 4,
             "owner": "Aatmaj-Zephyr",
             "repo": "A-collection-of-useful-repositories",
-            "stars": 306,
+            "stars": 309,
             "topics": [
               "awesome",
               "awesome-list",
@@ -820,7 +856,7 @@
             "open_issues": 38,
             "owner": "swapagarwal",
             "repo": "awesome-inspiration",
-            "stars": 304,
+            "stars": 308,
             "topics": [
               "awesome",
               "awesome-list",
@@ -854,7 +890,7 @@
             "open_issues": 11,
             "owner": "tvanantwerp",
             "repo": "github-for-non-programmers",
-            "stars": 213,
+            "stars": 214,
             "topics": []
           },
           "first_seen": "2026-08-28T20:46:48.098Z"
@@ -875,7 +911,7 @@
             "open_issues": 61,
             "owner": "DXHeroes",
             "repo": "knowledge-base-content",
-            "stars": 155,
+            "stars": 154,
             "topics": [
               "developer-experience",
               "developerexperience",
@@ -907,7 +943,7 @@
             "open_issues": 0,
             "owner": "LiviaGitHub",
             "repo": "basic-github-commands",
-            "stars": 32,
+            "stars": 36,
             "topics": []
           },
           "first_seen": "2026-08-28T20:46:48.098Z"
@@ -981,7 +1017,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-12-03T11:06:04.291Z",
+    "last_updated": "2027-01-01T17:17:47.189Z",
     "original_repository_info": {
       "archived": false,
       "description": null,
@@ -989,11 +1025,11 @@
       "id": 120436826,
       "language": null,
       "license": null,
-      "last_commit": "2026-08-05T05:45:18Z",
-      "open_issues": 1,
+      "last_commit": "2026-12-17T04:20:11Z",
+      "open_issues": 10,
       "owner": "szabgab",
       "repo": "awesome-for-non-programmers",
-      "stars": 2036,
+      "stars": 2071,
       "topics": [
         "awesome",
         "awesome-list",
@@ -1001,7 +1037,7 @@
         "readme"
       ]
     },
-    "original_repository_sha": "3fa8acb7d407493362afa918cc5c292e8ee764df",
+    "original_repository_sha": "dfda8ce0d6da42daac5eb20990f09f732873f8b2",
     "enhanced_repository": "enhansome/enhansome-for-non-programmers",
     "enhanced_repository_description": null,
     "title": "Awesome for non-programmers with stars"
